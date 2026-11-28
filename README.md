@@ -1,3 +1,7 @@
+## Screenshot
+
+![MMM-LocalTemperature Screenshot](docs/images/screenshot.png)
+
 # MMM-LocalTemperature
 
 A MagicMirror² module that displays the current outdoor temperature using data from OpenWeatherMap.
