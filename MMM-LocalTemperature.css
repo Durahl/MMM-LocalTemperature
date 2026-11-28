@@ -1,0 +1,56 @@
+@font-face {
+    font-family: 'DSEG7';
+    src: url('fonts/DSEG7Classic-Regular.woff2')
+        format('woff2');
+}
+
+@font-face {
+    font-family: 'MontserratLight';
+    src: url('fonts/Montserrat-Light.woff2')
+        format('woff2');
+}
+
+.lt-wrapper {
+    text-align: center;
+    min-width: 300px;
+}
+
+.lt-city {
+
+    font-family: 'MontserratLight', sans-serif;
+
+    text-transform: uppercase;
+
+    letter-spacing: 8px;
+
+    font-weight: normal;
+
+    margin-bottom: 25px;
+
+    opacity: 0.9;
+}
+
+.lt-temp {
+
+    font-family: 'DSEG7', monospace;
+
+    line-height: 1;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 0 10px currentColor,
+        0 0 20px currentColor,
+        0 0 30px currentColor;
+}
+
+.lt-feels {
+
+    font-family: 'MontserratLight', sans-serif;
+
+    letter-spacing: 6px;
+
+    opacity: 0.85;
+
+    text-transform: uppercase;
+}

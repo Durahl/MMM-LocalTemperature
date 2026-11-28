@@ -1,0 +1,8 @@
+{
+  "name": "MMM-LocalTemperature",
+  "version": "1.0.0",
+  "description": "Large digital temperature display using OpenWeatherMap",
+  "dependencies": {
+    "axios": "^1.7.0"
+  }
+}
