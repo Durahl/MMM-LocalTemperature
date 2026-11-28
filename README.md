@@ -44,7 +44,7 @@ cd ~/MagicMirror/modules
 Clone or copy the module into the modules directory:
 
 ```bash
-git clone <repository-url> MMM-LocalTemperature
+git clone https://github.com/Durahl/MMM-LocalTemperature MMM-LocalTemperature
 ```
 
 Install dependencies:
